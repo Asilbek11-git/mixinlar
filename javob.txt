@@ -1,0 +1,14 @@
+1. APIView da POST so'rovni qaysi metod boshqaradi? = create
+2. Yangi obyekt yaratilganda qaysi status qaytariladi= 201 crete
+3. Eng kam kod bilan list+create beradigan generic view= ListCreateAPIView
+4. GenericAPIView da serializerni qaysi atribut belgilaydi= serializer_class , generics
+5. Klassni URL ga ulash uchun nima chaqiriladi= path, as_view
+
+
+
+
+
+                                    lHeroList kod qatorlari             HeroDetail kod qatorlari
+Vazifa 1–2: APIView……                       23 Ta                           20 ta    
+Vazifa 3: Mixin + GenericAPIView               7 ta                             9 ta
+Vazifa 4: Tayyor generic view……                 3 ta                                3 ta
